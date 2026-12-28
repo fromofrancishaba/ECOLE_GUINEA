@@ -1,0 +1,625 @@
+{
+ "eleves": [
+  {
+   "id": "ELV-001",
+   "Nom": "CAMARA",
+   "Prénom": "Mamadou",
+   "Sexe": "M",
+   "Date Naissance": "2015-03-12",
+   "Classe": "CM2",
+   "Nom Tuteur": "Camara Sekou",
+   "Téléphone Tuteur": "622000001"
+  },
+  {
+   "id": "ELV-002",
+   "Nom": "BANGOURA",
+   "Prénom": "Aïssatou",
+   "Sexe": "F",
+   "Date Naissance": "2015-07-24",
+   "Classe": "CM2",
+   "Nom Tuteur": "Bangoura Ousmane",
+   "Téléphone Tuteur": "622000002"
+  },
+  {
+   "id": "ELV-003",
+   "Nom": "SOUMAH",
+   "Prénom": "Ibrahima",
+   "Sexe": "M",
+   "Date Naissance": "2014-11-05",
+   "Classe": "CM2",
+   "Nom Tuteur": "Soumah Alpha",
+   "Téléphone Tuteur": "622000003"
+  },
+  {
+   "id": "ELV-004",
+   "Nom": "SYLLA",
+   "Prénom": "Mariama",
+   "Sexe": "F",
+   "Date Naissance": "2015-01-18",
+   "Classe": "CE1",
+   "Nom Tuteur": "Sylla Fodé",
+   "Téléphone Tuteur": "622000004"
+  },
+  {
+   "id": "ELV-005",
+   "Nom": "DIALLO",
+   "Prénom": "Boubacar",
+   "Sexe": "M",
+   "Date Naissance": "2014-09-30",
+   "Classe": "CM1",
+   "Nom Tuteur": "Diallo Amadou",
+   "Téléphone Tuteur": "622000005"
+  },
+  {
+   "id": "ELV-006",
+   "Nom": "CONTE",
+   "Prénom": "Fatoumata",
+   "Sexe": "F",
+   "Date Naissance": "2015-05-14",
+   "Classe": "CM2",
+   "Nom Tuteur": "Conté Lansana",
+   "Téléphone Tuteur": "622000006"
+  },
+  {
+   "id": "ELV-007",
+   "Nom": "BALDE",
+   "Prénom": "Kadiatou",
+   "Sexe": "F",
+   "Date Naissance": "2015-08-19",
+   "Classe": "CE2",
+   "Nom Tuteur": "Baldé Cherif",
+   "Téléphone Tuteur": "622000007"
+  },
+  {
+   "id": "ELV-008",
+   "Nom": "TOURÉ",
+   "Prénom": "Mohamed",
+   "Sexe": "M",
+   "Date Naissance": "2014-12-01",
+   "Classe": "CM2",
+   "Nom Tuteur": "Touré Aboubacar",
+   "Téléphone Tuteur": "622000008"
+  },
+  {
+   "id": "ELV-009",
+   "Nom": "CISSÉ",
+   "Prénom": "Aminata",
+   "Sexe": "F",
+   "Date Naissance": "2015-02-10",
+   "Classe": "CP1",
+   "Nom Tuteur": "Cissé Bakary",
+   "Téléphone Tuteur": "622000009"
+  },
+  {
+   "id": "ELV-010",
+   "Nom": "BARRY",
+   "Prénom": "Alhassane",
+   "Sexe": "M",
+   "Date Naissance": "2015-06-22",
+   "Classe": "CM2",
+   "Nom Tuteur": "Barry Thierno",
+   "Téléphone Tuteur": "622000010"
+  }
+ ],
+ "notes": {
+  "ELV-001": {
+   "T1": {
+    "CM0": 8.0,
+    "CM1": 7.0,
+    "CM2": 8.0,
+    "CM3": 9.0,
+    "CM4": 7.0,
+    "CM5": 8.0,
+    "CM6": 9.0,
+    "CM7": 8.0,
+    "CM8": 7.0,
+    "CM9": 8.0
+   },
+   "T2": {
+    "CM0": 7.0,
+    "CM1": 8.0,
+    "CM2": 7.0,
+    "CM3": 8.0,
+    "CM4": 8.0,
+    "CM5": 7.0,
+    "CM6": 8.0,
+    "CM7": 7.0,
+    "CM8": 8.0,
+    "CM9": 8.0
+   },
+   "T3": {
+    "CM0": 8.0,
+    "CM1": 8.0,
+    "CM2": 8.0,
+    "CM3": 9.0,
+    "CM4": 8.0,
+    "CM5": 8.0,
+    "CM6": 9.0,
+    "CM7": 8.0,
+    "CM8": 7.0,
+    "CM9": 8.0
+   }
+  },
+  "ELV-002": {
+   "T1": {
+    "CM0": 6.0,
+    "CM1": 5.0,
+    "CM2": 6.0,
+    "CM3": 7.0,
+    "CM4": 6.0,
+    "CM5": 6.0,
+    "CM6": 7.0,
+    "CM7": 6.0,
+    "CM8": 5.0,
+    "CM9": 6.0
+   },
+   "T2": {
+    "CM0": 6.0,
+    "CM1": 7.0,
+    "CM2": 6.0,
+    "CM3": 7.0,
+    "CM4": 6.0,
+    "CM5": 7.0,
+    "CM6": 6.0,
+    "CM7": 7.0,
+    "CM8": 6.0,
+    "CM9": 6.0
+   },
+   "T3": {
+    "CM0": 6.0,
+    "CM1": 7.0,
+    "CM2": 7.0,
+    "CM3": 6.0,
+    "CM4": 7.0,
+    "CM5": 7.0,
+    "CM6": 7.0,
+    "CM7": 8.0,
+    "CM8": 7.0,
+    "CM9": 6.0
+   }
+  },
+  "ELV-003": {
+   "T1": {
+    "CM0": 9.0,
+    "CM1": 8.0,
+    "CM2": 9.0,
+    "CM3": 9.0,
+    "CM4": 8.0,
+    "CM5": 9.0,
+    "CM6": 9.0,
+    "CM7": 9.0,
+    "CM8": 8.0,
+    "CM9": 9.0
+   },
+   "T2": {
+    "CM0": 8.0,
+    "CM1": 9.0,
+    "CM2": 9.0,
+    "CM3": 8.0,
+    "CM4": 9.0,
+    "CM5": 9.0,
+    "CM6": 8.0,
+    "CM7": 9.0,
+    "CM8": 9.0,
+    "CM9": 8.0
+   },
+   "T3": {
+    "CM0": 9.0,
+    "CM1": 8.0,
+    "CM2": 9.0,
+    "CM3": 9.0,
+    "CM4": 9.0,
+    "CM5": 9.0,
+    "CM6": 9.0,
+    "CM7": 9.0,
+    "CM8": 8.0,
+    "CM9": 9.0
+   }
+  },
+  "ELV-004": {
+   "T1": {
+    "CE0": 4.0,
+    "CE1": 3.0,
+    "CE2": 4.0,
+    "CE3": 5.0,
+    "CE4": 4.0,
+    "CE5": 5.0,
+    "CE6": 6.0,
+    "CE7": 4.0,
+    "CE8": 3.0,
+    "CE9": 4.0
+   },
+   "T2": {
+    "CE0": 4.0,
+    "CE1": 5.0,
+    "CE2": 4.0,
+    "CE3": 5.0,
+    "CE4": 4.0,
+    "CE5": 5.0,
+    "CE6": 5.0,
+    "CE7": 5.0,
+    "CE8": 4.0,
+    "CE9": 4.0
+   },
+   "T3": {
+    "CE0": 4.0,
+    "CE1": 5.0,
+    "CE2": 5.0,
+    "CE3": 5.0,
+    "CE4": 5.0,
+    "CE5": 6.0,
+    "CE6": 5.0,
+    "CE7": 5.0,
+    "CE8": 6.0,
+    "CE9": 5.0
+   }
+  },
+  "ELV-005": {
+   "T1": {
+    "CM0": 7.0,
+    "CM1": 7.0,
+    "CM2": 8.0,
+    "CM3": 7.0,
+    "CM4": 7.0,
+    "CM5": 8.0,
+    "CM6": 8.0,
+    "CM7": 7.0,
+    "CM8": 7.0,
+    "CM9": 7.0
+   },
+   "T2": {
+    "CM0": 7.0,
+    "CM1": 8.0,
+    "CM2": 7.0,
+    "CM3": 8.0,
+    "CM4": 7.0,
+    "CM5": 8.0,
+    "CM6": 7.0,
+    "CM7": 8.0,
+    "CM8": 7.0,
+    "CM9": 7.0
+   },
+   "T3": {
+    "CM0": 7.0,
+    "CM1": 8.0,
+    "CM2": 8.0,
+    "CM3": 8.0,
+    "CM4": 7.0,
+    "CM5": 8.0,
+    "CM6": 8.0,
+    "CM7": 8.0,
+    "CM8": 8.0,
+    "CM9": 8.0
+   }
+  },
+  "ELV-006": {
+   "T1": {
+    "CM0": 5.0,
+    "CM1": 5.0,
+    "CM2": 6.0,
+    "CM3": 5.0,
+    "CM4": 5.0,
+    "CM5": 6.0,
+    "CM6": 6.0,
+    "CM7": 5.0,
+    "CM8": 5.0,
+    "CM9": 5.0
+   },
+   "T2": {
+    "CM0": 5.0,
+    "CM1": 6.0,
+    "CM2": 5.0,
+    "CM3": 6.0,
+    "CM4": 5.0,
+    "CM5": 6.0,
+    "CM6": 6.0,
+    "CM7": 6.0,
+    "CM8": 5.0,
+    "CM9": 5.0
+   },
+   "T3": {
+    "CM0": 5.0,
+    "CM1": 6.0,
+    "CM2": 6.0,
+    "CM3": 6.0,
+    "CM4": 5.0,
+    "CM5": 6.0,
+    "CM6": 6.0,
+    "CM7": 6.0,
+    "CM8": 7.0,
+    "CM9": 6.0
+   }
+  },
+  "ELV-007": {
+   "T1": {
+    "CE0": 8.0,
+    "CE1": 8.0,
+    "CE2": 7.0,
+    "CE3": 8.0,
+    "CE4": 8.0,
+    "CE5": 9.0,
+    "CE6": 8.0,
+    "CE7": 8.0,
+    "CE8": 7.0,
+    "CE9": 8.0
+   },
+   "T2": {
+    "CE0": 8.0,
+    "CE1": 8.0,
+    "CE2": 8.0,
+    "CE3": 8.0,
+    "CE4": 8.0,
+    "CE5": 9.0,
+    "CE6": 8.0,
+    "CE7": 9.0,
+    "CE8": 8.0,
+    "CE9": 7.0
+   },
+   "T3": {
+    "CE0": 8.0,
+    "CE1": 8.0,
+    "CE2": 9.0,
+    "CE3": 8.0,
+    "CE4": 8.0,
+    "CE5": 9.0,
+    "CE6": 8.0,
+    "CE7": 9.0,
+    "CE8": 9.0,
+    "CE9": 8.0
+   }
+  },
+  "ELV-008": {
+   "T1": {
+    "CM0": 3.0,
+    "CM1": 4.0,
+    "CM2": 3.0,
+    "CM3": 4.0,
+    "CM4": 3.0,
+    "CM5": 4.0,
+    "CM6": 5.0,
+    "CM7": 3.0,
+    "CM8": 3.0,
+    "CM9": 3.0
+   },
+   "T2": {
+    "CM0": 3.0,
+    "CM1": 4.0,
+    "CM2": 3.0,
+    "CM3": 4.0,
+    "CM4": 3.0,
+    "CM5": 4.0,
+    "CM6": 4.0,
+    "CM7": 4.0,
+    "CM8": 3.0,
+    "CM9": 3.0
+   },
+   "T3": {
+    "CM0": 3.0,
+    "CM1": 4.0,
+    "CM2": 4.0,
+    "CM3": 4.0,
+    "CM4": 3.0,
+    "CM5": 4.0,
+    "CM6": 4.0,
+    "CM7": 4.0,
+    "CM8": 5.0,
+    "CM9": 4.0
+   }
+  },
+  "ELV-009": {
+   "T1": {
+    "CP0": 7.0,
+    "CP1": 6.0,
+    "CP2": 7.0,
+    "CP3": 8.0,
+    "CP4": 7.0,
+    "CP5": 7.0,
+    "CP6": 8.0
+   },
+   "T2": {
+    "CP0": 7.0,
+    "CP1": 7.0,
+    "CP2": 7.0,
+    "CP3": 7.0,
+    "CP4": 7.0,
+    "CP5": 8.0,
+    "CP6": 7.0
+   },
+   "T3": {
+    "CP0": 7.0,
+    "CP1": 7.0,
+    "CP2": 8.0,
+    "CP3": 7.0,
+    "CP4": 7.0,
+    "CP5": 8.0,
+    "CP6": 7.0
+   }
+  },
+  "ELV-010": {
+   "T1": {
+    "CM0": 9.0,
+    "CM1": 9.0,
+    "CM2": 8.0,
+    "CM3": 9.0,
+    "CM4": 9.0,
+    "CM5": 9.0,
+    "CM6": 9.0,
+    "CM7": 9.0,
+    "CM8": 8.0,
+    "CM9": 9.0
+   },
+   "T2": {
+    "CM0": 9.0,
+    "CM1": 9.0,
+    "CM2": 9.0,
+    "CM3": 9.0,
+    "CM4": 9.0,
+    "CM5": 9.0,
+    "CM6": 9.0,
+    "CM7": 9.0,
+    "CM8": 9.0,
+    "CM9": 8.0
+   },
+   "T3": {
+    "CM0": 9.0,
+    "CM1": 9.0,
+    "CM2": 10.0,
+    "CM3": 9.0,
+    "CM4": 9.0,
+    "CM5": 10.0,
+    "CM6": 9.0,
+    "CM7": 9.0,
+    "CM8": 10.0,
+    "CM9": 9.0
+   }
+  }
+ },
+ "matieres": {
+  "CP": [
+   {
+    "id": "CP0",
+    "nom": "Lecture",
+    "coef": 1.0
+   },
+   {
+    "id": "CP1",
+    "nom": "Calcul écrit",
+    "coef": 1.0
+   },
+   {
+    "id": "CP2",
+    "nom": "Exercice sensoriel",
+    "coef": 1.0
+   },
+   {
+    "id": "CP3",
+    "nom": "Morale",
+    "coef": 1.0
+   },
+   {
+    "id": "CP4",
+    "nom": "Récitation et chant",
+    "coef": 1.0
+   },
+   {
+    "id": "CP5",
+    "nom": "Dessin",
+    "coef": 1.0
+   },
+   {
+    "id": "CP6",
+    "nom": "Écriture",
+    "coef": 1.0
+   }
+  ],
+  "CE": [
+   {
+    "id": "CE0",
+    "nom": "Lecture",
+    "coef": 1.0
+   },
+   {
+    "id": "CE1",
+    "nom": "Dictée question",
+    "coef": 1.0
+   },
+   {
+    "id": "CE2",
+    "nom": "Expression écrite",
+    "coef": 1.0
+   },
+   {
+    "id": "CE3",
+    "nom": "Géographie",
+    "coef": 1.0
+   },
+   {
+    "id": "CE4",
+    "nom": "Histoire",
+    "coef": 1.0
+   },
+   {
+    "id": "CE5",
+    "nom": "ECM",
+    "coef": 1.0
+   },
+   {
+    "id": "CE6",
+    "nom": "Science d'observation",
+    "coef": 1.0
+   },
+   {
+    "id": "CE7",
+    "nom": "Récitation et chant",
+    "coef": 1.0
+   },
+   {
+    "id": "CE8",
+    "nom": "Écriture",
+    "coef": 1.0
+   },
+   {
+    "id": "CE9",
+    "nom": "Calcul écrit",
+    "coef": 1.0
+   }
+  ],
+  "CM": [
+   {
+    "id": "CM0",
+    "nom": "Lecture",
+    "coef": 1.0
+   },
+   {
+    "id": "CM1",
+    "nom": "Dictée question",
+    "coef": 1.0
+   },
+   {
+    "id": "CM2",
+    "nom": "Rédaction",
+    "coef": 1.0
+   },
+   {
+    "id": "CM3",
+    "nom": "Géographie",
+    "coef": 1.0
+   },
+   {
+    "id": "CM4",
+    "nom": "Histoire",
+    "coef": 1.0
+   },
+   {
+    "id": "CM5",
+    "nom": "ECM",
+    "coef": 1.0
+   },
+   {
+    "id": "CM6",
+    "nom": "Science d'observation",
+    "coef": 1.0
+   },
+   {
+    "id": "CM7",
+    "nom": "Récitation et chant",
+    "coef": 1.0
+   },
+   {
+    "id": "CM8",
+    "nom": "Écriture",
+    "coef": 1.0
+   },
+   {
+    "id": "CM9",
+    "nom": "Calcul et problème",
+    "coef": 1.0
+   }
+  ]
+ },
+ "seuils": {
+  "admis": 6.5,
+  "repeche": 5
+ },
+ "dernier_id": 10
+}
